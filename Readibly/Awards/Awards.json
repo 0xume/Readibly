@@ -1,0 +1,114 @@
+[
+    {
+        "name": "First steps",
+        "description": "Finish your first book.",
+        "color": "Light Blue",
+        "criterion": "finished",
+        "value": 1,
+        "image": "checkmark.shield.fill"
+    },
+    {
+        "name": "10 out of 10",
+        "description": "Finish 10 books.",
+        "color": "Orange",
+        "criterion": "finished",
+        "value": 10,
+        "image": "guitars.fill"
+    },
+    {
+        "name": "20 is Plenty",
+        "description": "Finish 20 books.",
+        "color": "Teal",
+        "criterion": "finished",
+        "value": 20,
+        "image": "20.square.fill"
+    },
+    {
+        "name": "Bullseye!",
+        "description": "Finish 50 books.",
+        "color": "Orange",
+        "criterion": "finished",
+        "value": 50,
+        "image": "target"
+    },
+    {
+        "name": "Young star",
+        "description": "Finish 100 books.",
+        "color": "Yellow",
+        "criterion": "finished",
+        "value": 100,
+        "image": "sparkle"
+    },
+    {
+        "name": "You're On Fire!",
+        "description": "Finish 250 books.",
+        "color": "Strawberry",
+        "criterion": "finished",
+        "value": 250,
+        "image": "flame.fill"
+    },
+    {
+        "name": "Bookworm",
+        "description": "Finish 500 books.",
+        "color": "Midnight",
+        "criterion": "finished",
+        "value": 500,
+        "image": "eyeglasses"
+    },
+    {
+        "name": "Tsar",
+        "description": "Finish 1000 books.",
+        "color": "Gold",
+        "criterion": "finished",
+        "value": 1000,
+        "image": "crown.fill"
+    },
+    {
+        "name": "Simple user",
+        "description": "Create your first catalogue.",
+        "color": "Dark Blue",
+        "criterion": "сatalogues",
+        "value": 1,
+        "image": "person.circle.fill"
+    },
+    {
+        "name": "Amateur",
+        "description": "Create 10 catalogues.",
+        "color": "Purple",
+        "criterion": "сatalogues",
+        "value": 10,
+        "image": "paperplane.fill"
+    },
+    {
+        "name": "Organizilla",
+        "description": "Create 20 catalogues.",
+        "color": "Red",
+        "criterion": "сatalogues",
+        "value": 20,
+        "image": "tray.2.fill"
+    },
+    {
+        "name": "Sheesh!",
+        "description": "Create 50 catalogues.",
+        "color": "Pink",
+        "criterion": "сatalogues",
+        "value": 50,
+        "image": "bolt.circle.fill"
+    },
+    {
+        "name": "Are you even real?",
+        "description": "Create 100 catalogues.",
+        "color": "Black",
+        "criterion": "сatalogues",
+        "value": 100,
+        "image": "eyes"
+    },
+    {
+        "name": "Patron",
+        "description": "You bought Readibly Premium",
+        "color": "Green",
+        "criterion": "unlock",
+        "value": 0,
+        "image": "dollarsign.circle.fill"
+    }
+]
