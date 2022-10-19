@@ -8,12 +8,6 @@
 import SwiftUI
 import CoreData
 
-enum AddBook {
-    case barcode
-    case hand
-    case online
-}
-
 struct BooksView: View {
     static var openTag: String? = "Open"
     static var finishTag: String? = "Finish"

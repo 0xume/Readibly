@@ -7,12 +7,6 @@
 
 import SwiftUI
 
-enum Filter {
-    case optimized
-    case title
-    case language
-}
-
 struct BooksViewHeader: View {
     var showFinishedBooks = false
 

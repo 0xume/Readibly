@@ -12,11 +12,12 @@ import AVFoundation
 extension BooksView {
     class ViewModel: NSObject, ObservableObject, NSFetchedResultsControllerDelegate {
         let dataController: DataController
-
-        var sortOrder = Book.SortOrder.optimized
         let showFinishedBooks: Bool
 
+        var sortOrder = Book.SortOrder.optimized
+
         let booksController: NSFetchedResultsController<Book>
+
         @Published var books = [Book]()
 
         @Published var turnOnFlashlight = false

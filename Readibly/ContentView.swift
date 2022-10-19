@@ -21,24 +21,28 @@ struct ContentView: View {
                     Image(systemName: "book")
                           Text("Opened")
                 }
+
             BooksView(dataController: dataController, showFinishedBooks: true)
                 .tag(BooksView.finishTag)
                 .tabItem {
                     Image(systemName: "book.closed")
                     Text("Finished")
                 }
+
              OrganizerView()
                 .tag(OrganizerView.tag)
                 .tabItem {
                     Image(systemName: "books.vertical")
                     Text("Organizer")
                 }
+
              Settings()
                 .tag(Settings.tag)
                 .tabItem {
                     Image(systemName: "gearshape")
                     Text("Settings")
             }
+
         }.onChange(of: scenePhase) { newValue in
             switch newValue {
             case .active:
@@ -46,7 +50,7 @@ struct ContentView: View {
             default:
               break
             }
-          }
+        }
     }
 
     func performActionIfNeeded() {

@@ -30,6 +30,7 @@ class EmailHelper: NSObject, MFMessageComposeViewControllerDelegate, MFMailCompo
 
             EmailHelper.getRootViewController()?.present(picker, animated: true, completion: nil)
         }
+
     func messageComposeViewController(
         _ controller: MFMessageComposeViewController,
         didFinishWith result: MessageComposeResult
@@ -37,6 +38,7 @@ class EmailHelper: NSObject, MFMessageComposeViewControllerDelegate, MFMailCompo
         EmailHelper.getRootViewController()?.dismiss(animated: true, completion: nil)
 
     }
+
     static func getRootViewController() -> UIViewController? {
         let allScenes = UIApplication.shared.connectedScenes
         let scene = allScenes.first { $0.activationState == .foregroundActive }

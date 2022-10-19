@@ -18,6 +18,7 @@ class AppDelegate: NSObject, UIApplicationDelegate {
         if let shortcutItem = options.shortcutItem {
               actionService.action = Action(shortcutItem: shortcutItem)
             }
+
         let configuration = UISceneConfiguration(
               name: connectingSceneSession.configuration.name,
               sessionRole: connectingSceneSession.role

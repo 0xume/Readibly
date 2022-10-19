@@ -9,14 +9,16 @@ import SwiftUI
 
 struct OrganizerView: View {
     static var tag: String? = "Organizer"
+
     @EnvironmentObject var dataController: DataController
     @EnvironmentObject var actionService: ActionService
-    @Environment(\.colorScheme) var colorScheme
 
     @FetchRequest(
         entity: Catalogue.entity(),
         sortDescriptors: [NSSortDescriptor(keyPath: \Catalogue.name, ascending: true)]
     ) var catalogues: FetchedResults<Catalogue>
+
+    @Environment(\.colorScheme) var colorScheme
 
     @ViewBuilder var emptyList: some View {
         VStack {

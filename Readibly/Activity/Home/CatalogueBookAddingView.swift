@@ -8,9 +8,12 @@
 import SwiftUI
 
 struct CatalogueBookAddingView: View {
-    @FetchRequest(entity: Catalogue.entity(), sortDescriptors: []) var catalogues: FetchedResults<Catalogue>
-    @Environment(\.dismiss) var dismiss
     @EnvironmentObject var dataController: DataController
+
+    @FetchRequest(entity: Catalogue.entity(), sortDescriptors: []) var catalogues: FetchedResults<Catalogue>
+
+    @Environment(\.dismiss) var dismiss
+
     var book: Book
 
     @ViewBuilder var emptyList: some View {
@@ -18,7 +21,7 @@ struct CatalogueBookAddingView: View {
              .font(.title)
              .bold()
 
-         Text("You don't have any catalogues yet")
+         Text("You haven't created any catalogues yet")
              .padding()
              .foregroundColor(.secondary)
          Text("Please, add new ones in Organizer 👆")
@@ -26,6 +29,7 @@ struct CatalogueBookAddingView: View {
              .padding(.horizontal)
 
     }
+
     var body: some View {
         VStack {
             if catalogues.isEmpty {

@@ -40,18 +40,22 @@
 "Find Online" = "Найти Онлайн";
 "Add by hand" = "Добавить вручную";
 
-/* Texts used in OrganizerView */
-"Your catalogues 🗳" = "Твои каталоги 🗳";
-"You can sort your books here!" = "Ты можешь сортировать тут книги!";
-"Tap the + button above to add a catalogue 👆" = "Нажми плюс наверху, чтобы добавить каталог 👆";
+/* Catalogue texts */
+"Your catalogues 🗳" = "Ваши каталоги 🗳";
+"You can sort your books here!" = "Вы можете сортировать тут книги!";
+"Tap the + button above to add a catalogue 👆" = "Нажмите плюс наверху, чтобы добавить каталог 👆";
 
 "%lld books" = "%lld книг";
-"Your lists" = "Твои каталоги";
+"Your lists" = "Ваши каталоги";
 "Catalogue name" = "Имя каталога";
 "Catalogue books 📔" = "Книги в каталоге 📔";
-"You don't have anything here yet." = "Ты пока ничего сюда не добавил.";
-"Add new books from an opened or a finished section!" = "Добавь новые книги в секциях открытых и закрытых книг!";
-"By the way, you can change the name of this catalogue by tapping it atop 👆" = "Кстати, ты можешь изменить имя этого каталога просто нажав на него наверху";
+"You haven't added anything here yet." = "Вы пока ничего сюда не добавили.";
+"Add new books from the opened or the finished section!" = "Добавьте новые книги в секциях открытых и закрытых книг!";
+"By the way, you can change the name of this catalogue by tapping it atop 👆" = "Кстати, вы можете изменить имя этого каталога просто нажав на него наверху";
+
+"No catalogues 🗳" = "Пусто 🗳";
+"You haven't created any catalogues yet" = "Вы пока не создали новых каталогов";
+"Please, add new ones in Organizer 👆" = "Пожалуйста, сделайте это в Органайзере 👆";
 
 /* Texts used in AppearanceView */
 "Appearance 🏜" = "Вид 🏜";
@@ -69,9 +73,9 @@
 "Cancel" = "Отмена";
 "Online Searching 📱" = "Онлайн Поиск 📱";
 "Search..." = "Поиск...";
-"Search a lot of books here 🕵️" = "Загугли книгу тут 🕵️";
-"You can use a book title or authors 🤩" = "Ты можешь использовать назавние книги или авторов 🤩";
-"Tap the book -> + new book in a booklist" = "Нажал на книгу -> + новая книга в твоем списке";
+"Search a lot of books here 🕵️" = "Загуглить книгу тут 🕵️";
+"You can use a book title or authors 🤩" = "Вы можете использовать назавние книги или авторов 🤩";
+"Tap the book -> + a new book in the booklist" = "Нажали на книгу -> + новая книга в вашем списке";
 
 /* Texts used for sorting books */
 "Optimized 🙂" = "Оптимизированый 🙂";
@@ -89,7 +93,7 @@
 
 /* Texts in AboutView */
 "About 😲" = "Обо мне 😲";
-"Hello, my name is Andrei and I am an individual iOS developer who created Readibly. I hope you like this app. So, I would appriciate if you rate it! Besides, it's my second big project 🖖" = "Привет, меня зовут Андрей, и я являюсь инди iOS разработчиком, который создал Readibly. Я надеюсь, что тебе нравится это приложение. Поэтому, я был бы рад, если бы ты оценил это приложение! Кстати, это мой второй большой проект 🖖";
+"Hello, my name is Andrei, and I am an individual iOS developer who created Readibly. I hope you like this app. So, I would appreciate if you rate it! Besides, it's my second big project 🖖" = "Здравствуйте, меня зовут Андрей, и я являюсь инди разработчиком, который создал Readibly. Я надеюсь, что вам нравится это приложение. Поэтому, я был бы рад, если бы вы оценили это приложение! Кстати, это мой второй большой проект 🖖";
 "twitter" = "twitter";
 "instagram" = "instagram";
 "mail" = "mail";
@@ -98,7 +102,7 @@
 /* Setting View */
 "Readibly" = "Readibly";
 "Premium" = "Premium";
-"Unlock new icons and iCloud" = "Разблокируй новые иконки и iCloud";
+"Unlock new icons and iCloud" = "Разблокируйте новые иконки и iCloud";
 "crown" = "crown";
 "" = "";
 "App icon" = "Иконки";
@@ -116,7 +120,7 @@
 "Publisher" = "Публикатор";
 "Publication Date" = "Дата публикации";
 "ISBN" = "ISBN";
-"<- Tap to add an image" = "<- Нажми, чтобы добавить картинку";
+"<- Tap to add an image" = "<- Нажмите, чтобы добавить картинку";
 "Authors" = "Авторы";
 "Book info" = "Информация о книге";
 "Photo" = "Фото";
@@ -124,32 +128,32 @@
 "Save" = "Сохранить";
 
 /* Texts in BooksView */
-"Your opened books 📗" = "Твои открытые книги 📗";
+"Your opened books 📗" = "Ваши открытые книги 📗";
 "All opened books will be shown here!" = "Все открытые книги будут показаны тут!";
-"Your finished books 📓" = "Твои закрытые книги 📓";
+"Your finished books 📓" = "Ваши закрытые книги 📓";
 "All finished books will be shown here!" = "Все закрытые книги будут показаны тут!";
-"Tap the + button above to add a book 👆" = "Нажми + наверху, чтобы добавить книгу 👆";
+"Tap the + button above to add a book 👆" = "Нажмите + наверху, чтобы добавить книгу 👆";
 
 /* Texts for changing a book status*/
-"You want to start reading this book ?" = "Ты хочешь начать читать эту книгу ?";
+"You want to start reading this book ?" = "Вы хотите начать читать эту книгу ?";
 "Let's do that 🎇" = "Давай сделаем это 🎇";
 "Maybe later 🍹" = "Может быть потом 🍹";
 
-"You've already read this book ?" = "Ты уже прочитал эту книгу ?";
+"You've already read this book ?" = "Вы уже прочитали эту книгу ?";
 "Yup 🥧" = "Ага 🥧";
 "Not yet 🔥" = "Еще нет 🔥";
 
-"You want to reread this book ?" = "Ты хочешь перечитать книгу ?";
+"You want to reread this book ?" = "Вы хотите перечитать книгу ?";
 "Why not? 🐠" = "Почему бы нет? 🐠";
 "Cut me some slack 🛀" = "Отстань 🛀";
 
 /* Texts used in alerts */
 "Oops!" = "Упс!";
-"You already have this book" = "Ты уже добавил эту книгу";
+"You have already had this book" = "Вы уже добавили эту книгу";
 "OK" = "ОК";
 
 "Not found" = "Не найдена";
-"We didn't find this book!" = "Мы не нашли эту книгу!";
+"We haven't found this book!" = "Мы не нашли эту книгу!";
 "Got it" = "Хорошо";
 
 /* Award texts */
@@ -163,25 +167,25 @@
 "iCloud" = "iCloud";
 "iCloud 🌁" = "iCloud 🌁";
 "iCloud sync" = "iCloud синхронизация";
-"All data will not be shared with us. So, don't worry about it!" = "У нас нет доступа к твоим данным. Не волнуся!";
+"All data will not be shared with us. So, don't worry about it!" = "У нас нет доступа к вашим данным. Не волнуйтесь!";
 
 "%@" = "%@";
 
 
 
 // Unlock Full App
-"Get access to all our features" = "Получи доступ ко всем фичам";
+"Get access to all our features" = "Получите доступ ко всем фичам";
 "Buy for %@" = "Купить за %@";
 "Restore Purchases" = "Восстановить покупки";
 "If you bought Premium earlier, tap Restore Purchases to activate it!" = "Если вы купили премиум раннее, восстановите покупки для его активации";
 
 "iCloud support" = "Поддержка iCloud";
-"Share books between your devices" = "Делись книгами между девайсами";
+"Share books between your devices" = "Делитесь книгами между девайсами";
 "Gorgeous icons" = "Крутые иконки";
-"Alter icons as you wish!" = "Изменяй иконки как ты хочешь!";
+"Alter icons as you wish!" = "Изменяйте иконки как вы хотите!";
 "Dark or light? There is a question!" = "Тьма или свет? Вот в чем вопрос!";
-"Support new updates" = "Поддержи обновления";
+"Support new updates" = "Поддержите обновления";
 "I would appreciate it!" = "Мы будем признательны!";
 "Thank you!" = "Спасибо за покупку!";
 "Loading…" = "Загрузка...";
-"Thank you! Your request is pending approval, but you can carry on using the app in the meantime." = "Спасибо за покупку! Ващ запрос ожидает одобрения, но вы все равно можете продолжить использовать приложение.";
+"Thank you! Your request is pending approval, but you can carry on using the app in the meantime." = "Спасибо за покупку! Ваш запрос ожидает одобрения, но вы все равно можете продолжить использовать приложение.";

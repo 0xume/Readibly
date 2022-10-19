@@ -26,10 +26,10 @@ struct OrganizerDetailView: View {
                 .font(.title)
                 .bold()
 
-            Text("You don't have anything here yet.")
+            Text("You haven't added anything here yet.")
                 .padding()
                 .foregroundColor(.secondary)
-            Text("Add new books from an opened or a finished section!")
+            Text("Add new books from the opened or the finished section!")
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)
 
